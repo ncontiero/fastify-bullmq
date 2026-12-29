@@ -7,3 +7,7 @@ shellEmulator: true
 allowBuilds:
   msgpackr-extract: true
   unrs-resolver: true
+
+permissions:
+  rules: {}
+  unused: prune
