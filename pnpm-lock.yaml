@@ -186,17 +186,17 @@ importers:
   .:
     dependencies:
       '@bull-board/api':
-        specifier: 9.15.1
-        version: 9.15.1(@bull-board/ui@9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))
+        specifier: 9.15.2
+        version: 9.15.2(@bull-board/ui@9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))
       '@bull-board/fastify':
-        specifier: 9.15.1
-        version: 9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))
+        specifier: 9.15.2
+        version: 9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))
       '@t3-oss/env-core':
         specifier: 0.13.11
         version: 0.13.11(@typescript/typescript6@6.0.2)(valibot@1.6.0(@typescript/typescript6@6.0.2))(zod@4.6.7)
       bullmq:
-        specifier: 6.9.2
-        version: 6.9.2(ioredis@6.2.0(supports-color@11.0.0))
+        specifier: 6.9.8
+        version: 6.9.8(ioredis@6.2.0(supports-color@11.0.0))
       fastify:
         specifier: 5.12.10
         version: 5.12.10
@@ -254,10 +254,10 @@ packages:
     resolution: {integrity: sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==}
     engines: {node: '>=6.9.0'}
 
-  '@bull-board/api@9.15.1':
-    resolution: {integrity: sha512-3mSKs6cI15UhgjmYUINSUe0MC85BQ7B+J9DGX8c5gA8elZ7Do4qMhnM+WCL8ixH6raEhatZnho7gtOwp1bYl+g==}
+  '@bull-board/api@9.15.2':
+    resolution: {integrity: sha512-za4MPGDMQ2K4/5MSxgpwYPixCrQt9mH9HgVoTtd0wctl/iUSVejMR3+372VU2Fam935gyJs4bh3dyCsJnA+D+A==}
     peerDependencies:
-      '@bull-board/ui': 9.15.1
+      '@bull-board/ui': 9.15.2
       bull: ^4.16.5
       bullmq: ^5.56.0 || ^6.0.0
     peerDependenciesMeta:
@@ -266,11 +266,11 @@ packages:
       bullmq:
         optional: true
 
-  '@bull-board/fastify@9.15.1':
-    resolution: {integrity: sha512-atxUssg2z6uSPI2mX2leWXT/0dCB7jVRhhUg7oI1LAoovFYBKV3PQ0P+KfmEC6SXnMMHowh1BajWSykQ0qa5nA==}
+  '@bull-board/fastify@9.15.2':
+    resolution: {integrity: sha512-+/gF8mgrO+Q/Cl8fYUVrIc5DFVgxT7TzcFm4SHciC+HLkEpU7fYztnX5JpMzCPYnM5xQKdRsHe9NrEEHCTdJiw==}
 
-  '@bull-board/ui@9.15.1':
-    resolution: {integrity: sha512-uplxh5Bdcxxncl9NxaNWAaEMhzUcf+ySmiB2MrESaKJiRgycgHHB7bNptWbbVozipKr1tmzxSa5K7uxhzeXfLg==}
+  '@bull-board/ui@9.15.2':
+    resolution: {integrity: sha512-XzH7vaMDaxiKKUjOKJL6GFppumZ4xpCl+XtIhJ4Sx3QLNXAaykJE4VOPE5vQ7sqOYeVuixREpY1kmLp8AQVeQg==}
 
   '@cacheable/memory@2.2.2':
     resolution: {integrity: sha512-3hVfIqv0zB6W6TmFQS/O5qJY5G/PHpIFWn97VJso4m/GhjQra3X5Pwr7ST1e2QH5I0XBVCY55IK4ZvaP/HO1qw==}
@@ -1491,8 +1491,8 @@ packages:
     resolution: {integrity: sha512-2uhx+Lkzc2fnAcNEpzbJziSzwdv6cJjxxsi9oByBhSuy2wffAPzmazVDiWJk2xDKULFONl5gNOEOLOupQ8gsPg==}
     engines: {node: '>=18.20'}
 
-  bullmq@6.9.2:
-    resolution: {integrity: sha512-jZegPBQTfbl4OqFqacO0q7FkKb9koPgtd4eASAZFF8kJnWB9/2lpL6kKfZZvkagqUp6MCGd6W1bNc6hvswRPUg==}
+  bullmq@6.9.8:
+    resolution: {integrity: sha512-HCmfQfReEXdI7bRSwu/oVnEPshmVGUwjODNHyl0i/QB74TtdA5ZobIoZEukjSfa1eLSCoIZcCd2kBxYF8O3Gaw==}
     engines: {node: '>=14.18.0'}
     peerDependencies:
       bullmq-otel: '>=2.0.0'
@@ -1632,8 +1632,8 @@ packages:
       typescript:
         optional: true
 
-  cron-parser@5.10.7:
-    resolution: {integrity: sha512-ST6Y7vq40qyah/5sGTKpj2DpABiRL9khy8xC+amICUXbwAWXzzzWs11wxyV/hG+SVQHMLyUKRxBZpqElsJo8+Q==}
+  cron-parser@5.11.0:
+    resolution: {integrity: sha512-xdyeE3iQWwgRPaS3DJfVD/ZJ5doAdR6xZ8nSXxwWhfupKAUJ32kJKSYGycYl7BWNWoZUXsXKnizs/GcR2DkHyA==}
     engines: {node: '>=18'}
 
   croner@4.1.97:
@@ -3557,20 +3557,20 @@ snapshots:
 
   '@babel/helper-validator-identifier@7.29.20': {}
 
-  '@bull-board/api@9.15.1(@bull-board/ui@9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))':
+  '@bull-board/api@9.15.2(@bull-board/ui@9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))':
     dependencies:
-      '@bull-board/ui': 9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))
+      '@bull-board/ui': 9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))
       redis-info: 3.1.0
       valibot: 1.6.0(@typescript/typescript6@6.0.2)
     optionalDependencies:
-      bullmq: 6.9.2(ioredis@6.2.0(supports-color@11.0.0))
+      bullmq: 6.9.8(ioredis@6.2.0(supports-color@11.0.0))
     transitivePeerDependencies:
       - typescript
 
-  '@bull-board/fastify@9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))':
+  '@bull-board/fastify@9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))':
     dependencies:
-      '@bull-board/api': 9.15.1(@bull-board/ui@9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))
-      '@bull-board/ui': 9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))
+      '@bull-board/api': 9.15.2(@bull-board/ui@9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))
+      '@bull-board/ui': 9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))
       '@fastify/static': 11.0.0
       '@fastify/view': 12.0.1
       ejs: 7.0.2
@@ -3579,9 +3579,9 @@ snapshots:
       - bullmq
       - typescript
 
-  '@bull-board/ui@9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))':
+  '@bull-board/ui@9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))':
     dependencies:
-      '@bull-board/api': 9.15.1(@bull-board/ui@9.15.1(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)))
+      '@bull-board/api': 9.15.2(@bull-board/ui@9.15.2(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0))))(@typescript/typescript6@6.0.2)(bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)))
     transitivePeerDependencies:
       - bull
       - bullmq
@@ -4812,9 +4812,9 @@ snapshots:
 
   builtin-modules@5.5.0: {}
 
-  bullmq@6.9.2(ioredis@6.2.0(supports-color@11.0.0)):
+  bullmq@6.9.8(ioredis@6.2.0(supports-color@11.0.0)):
     dependencies:
-      cron-parser: 5.10.7
+      cron-parser: 5.11.0
       msgpackr: 2.1.4
       node-abort-controller: 3.1.1
       semver: 7.8.6
@@ -4935,7 +4935,7 @@ snapshots:
     optionalDependencies:
       typescript: '@typescript/typescript6@6.0.2'
 
-  cron-parser@5.10.7:
+  cron-parser@5.11.0:
     dependencies:
       luxon: 3.7.2
 
